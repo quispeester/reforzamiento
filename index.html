@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portal de la U.E. Nuestra Señora del Socavón 2 - Oruro">
+  <title>ejercicio 1</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  
+  <style>
+    .bg-oruro { background-color: #900C3F !important; }
+    .text-oruro { color: #900C3F !important; }
+    .btn-oruro { background-color: #900C3F; color: white; }
+    .btn-oruro:hover { background-color: #581845; color: white; }
+  </style>
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+
+  <header class="sticky-top shadow-sm">
+    <nav class="navbar navbar-expand-md navbar-dark bg-oruro" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">
+          <i class="bi bi-book-half me-2"></i>U.E. Ntra. Sra. del Socavón 2
+        </a>
+        
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menuInstitucional" aria-controls="menuInstitucional" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuInstitucional">
+          <menu class="navbar-nav ms-auto mb-2 mb-md-0 p-0">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Comunicados</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Plataforma Virtual</a></li>
+          </menu>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container d-flex flex-column justify-content-center align-items-center flex-grow-1 text-center py-5">
+    <h1 class="display-5 fw-bold text-dark mb-3">Formando a la Juventud Orureña</h1>
+    <p class="lead text-muted mb-4 px-md-5">Educación con valores, disciplina y excelencia académica bajo el manto protector de la Mamita del Socavón.</p>
+    
+    <button type="button" class="btn btn-oruro btn-lg px-5 rounded-pill shadow" data-bs-toggle="modal" data-bs-target="#modalAniversario">
+      <i class="bi bi-calendar-event me-2"></i> Ver Anuncio Importante
+    </button>
+  </main>
+
+  <section class="modal fade" id="modalAniversario" tabindex="-1" aria-labelledby="tituloModalAniversario" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <article class="modal-content border-0 shadow-lg overflow-hidden">
+        <header class="bg-warning text-dark text-center p-4">
+          <h2 class="modal-title fs-4 fw-bold w-100" id="tituloModalAniversario">
+            ¡ESTAMOS DE ANIVERSARIO! 🥳
+          </h2>
+        </header>
+        
+        <div class="modal-body p-4 text-center bg-white">
+          <h3 class="text-oruro fw-bold mb-3">Gran Feria Científica 2026</h3>
+          <p class="fs-6 text-secondary mb-4">
+            Invitamos a todos los padres de familia y a la comunidad de Oruro a participar de nuestra feria anual. Déjanos tu correo y te enviaremos el <strong>programa oficial y los horarios</strong>.
+          </p>
+          <form class="px-md-3">
+            <div class="mb-3">
+              <label for="correoTutor" class="visually-hidden">Correo Electrónico</label>
+              <input type="email" id="correoTutor" class="form-control form-control-lg text-center bg-light" placeholder="correo@ejemplo.com" required>
+            </div>
+            <button type="submit" class="btn btn-oruro btn-lg w-100 fw-bold shadow-sm">
+              <i class="bi bi-send me-2"></i> Recibir Programa
+            </button>
+          </form>
+        </div>
+
+        <footer class="modal-footer bg-light border-0 justify-content-center py-3">
+          <button type="button" class="btn btn-link text-muted text-decoration-none small" data-bs-dismiss="modal">
+            <em>Cerrar ventana</em>
+          </button>
+        </footer>
+      </article>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      setTimeout(function() {
+        const modalElement = document.getElementById('modalAniversario');
+        const miModalInstitucional = new bootstrap.Modal(modalElement);
+        miModalInstitucional.show();
+      }, 3000);
+    });
+  </script>
+</body>
+</html>
